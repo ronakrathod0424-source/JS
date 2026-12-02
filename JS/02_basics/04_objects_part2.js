@@ -53,5 +53,3 @@ const {coursename} = course
 
 console.log(coursename);
 
-
-// function that adds two number

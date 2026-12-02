@@ -1,0 +1,8 @@
+{
+    "github.copilot.enable": {
+        "*": true
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "github.copilot.nextEditSuggestions.allowWhitespaceOnlyChanges": false,
+    "editor.inlineSuggest.enabled": true
+}
