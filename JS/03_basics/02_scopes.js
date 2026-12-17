@@ -18,4 +18,19 @@ console.log(name) //output:- nik because name variable is block scoped and it is
 
 
 //------------------------------------------------------------------------------------------------------------------------------------------
+//nested block scope
+function one(){
+    const  username = "OG"
 
+    function two(){
+        const wabsite ="YouTube"
+        console.log(username);
+    }
+    // console.log(wabsite);
+
+    // two()
+}
+
+one()
+
+   
