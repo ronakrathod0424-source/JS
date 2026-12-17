@@ -24,13 +24,13 @@ function one(){
 
     function two(){
         const wabsite ="YouTube"
-        console.log(username);
+        console.log(username);//output:- OG because username is accessible in nested function two but wabsite is not accessible in function one because it is block scoped and it is defined in function two
     }
-    // console.log(wabsite);
+    console.log(wabsite); //output:- error because wabsite is block scoped and it is defined in function two so it is not accessible in function one
 
-    // two()
+    two()//output:- OG because username is accessible in nested function two but wabsite is not accessible in function one because it is block scoped and it is defined in function two
 }
 
-one()
+one() //output:- OG because username is accessible in nested function two but wabsite is not accessible in function one because it is block scoped and it is defined in function two
 
    
