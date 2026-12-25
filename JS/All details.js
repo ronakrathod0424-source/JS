@@ -15,3 +15,4 @@ console.log(typeof(a));// Output :-Number
 //a = 10;
 //initialization
 
+// How to select multip word or array or value for Change (ctrl + D)
