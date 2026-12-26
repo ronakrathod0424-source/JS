@@ -34,14 +34,44 @@ for (let a = 1; a < 10; a++) {
 
 //----------------------------------------------------------
 let myArry =["japan","india","dubai"]
-console.log(myArry.length);
+//console.log(myArry.length);
 
 
 for (let index = 0; index < myArry.length; index++) {
     const element = myArry[index];
-    console.log(element);
+    //console.log(element);
     
     
 }
 //--------------------------------------------------
 //break and continue
+//break 
+for (let index = 1; index <= 10; index++) {
+   if (index == 5) {
+    //console.log(`5 is Detected`);
+    break
+   }
+
+   // console.log(`value of i is ${index}`);
+}
+
+//continue--------------------------
+for (let index = 1; index <= 10; index++) {
+   if (index == 5) {
+    console.log(`5 is Detected`);
+    continue     // skip your continue for one time 
+   }
+
+    console.log(`value of i is ${index}`);
+}
+//output:_
+//value of i is 1
+// value of i is 2
+// value of i is 3
+// value of i is 4
+// 5 is Detected
+// value of i is 6
+// value of i is 7
+// value of i is 8
+// value of i is 9
+// value of i is 10
