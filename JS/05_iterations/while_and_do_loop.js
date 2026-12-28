@@ -18,6 +18,8 @@ while (arr < myarray.length) {
 
 let score = 1
 do {
-    console.log(`Scroe is ${score}`); // value is inserted.
+   // console.log(`Scroe is ${score}`); // value is inserted.
    score++  
 } while (score <= 10);// condition
+
+
